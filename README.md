@@ -55,10 +55,17 @@ resources/
 
 ---
 
+##  Entity Relationship Diagram
+
+<img width="795" height="603" alt="Screenshot 2026-02-23 at 17 04 00" src="https://github.com/user-attachments/assets/d839ac17-3ecd-4a16-9a5e-e713b3c219c5" />
+
+---
+
 ##  Video du Résultat
 
 
 https://github.com/user-attachments/assets/19484c34-d81a-41da-8043-d60754ceb967
 
 ---
+
 
